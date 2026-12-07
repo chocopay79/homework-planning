@@ -1,1 +1,2 @@
-# homework-planning
+александр
+Планирование и Git
